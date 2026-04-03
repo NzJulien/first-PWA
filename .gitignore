@@ -1,0 +1,61 @@
+*
+# ======================
+# 🐍 PYTHON / FASTAPI
+# ======================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# Environment variables (IMPORTANT: never push secrets)
+.env
+
+# Database
+*.sqlite3
+
+# Logs
+*.log
+
+# ======================
+# 🌐 NODE / FRONTEND
+# ======================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+
+# ======================
+# 🧠 CACHE / TEMP FILES
+# ======================
+.cache/
+*.cache
+
+# ======================
+# 💻 IDE / EDITOR
+# ======================
+.vscode/
+.idea/
+
+# ======================
+# 🖥️ OS FILES
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# 🔐 SECRETS / CONFIG
+# ======================
+config.json
+secrets.json
